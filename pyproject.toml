@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sheetguard"
+version = "0.1.0"
+description = "Validate CSV data against a small JSON rules file before import or rendering. 导入或渲染前，用一份小小的 JSON 规则校验 CSV 数据。"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Jackson Ma" }]
+keywords = ["csv", "validation", "data-quality", "cli", "json-rules"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+sheetguard = "sheetguard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Jacksonx01/sheetguard"
+Issues = "https://github.com/Jacksonx01/sheetguard/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
