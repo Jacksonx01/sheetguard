@@ -1,0 +1,1 @@
+{"columns":{"city":{"max_length":30,"required":true},"code":{"pattern":"^[A-Z]{2}-[0-9]+$"},"name":{"max_length":40,"required":true,"unique":true},"opened":{"type":"date"},"price_92":{"max":20,"min":0,"required":true,"type":"number"},"status":{"enum":["on","off"],"required":true}},"required_columns":["name","city","price_92","status"]}
